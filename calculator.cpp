@@ -1,11 +1,12 @@
-include "calculator.h"
+#include "calculator.h"
 
-double Calculator::Add (double a, double b)
+double Calculator::Add(double a, double b)
 {
-	return a + b;
+    return a + b;
 }
 
-double Calculator::Sub (double a, double b)
+double Calculator::Sub(double a, double b)
 {
-	return a - b;
+    return a - b;
 }
+
